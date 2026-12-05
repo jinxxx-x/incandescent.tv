@@ -1214,3 +1214,22 @@ nav.nav-links-only .site-logo {
 @media (prefers-reduced-motion: reduce) {
     .poster-grid .card-image-wrapper img { transition: none; }
 }
+
+/* ─── Section labels line up with the content below ───
+   Each label has 1rem of padding so the rule line stops short of the text;
+   shift the label left by that padding so the text starts on the content edge. */
+.editorial-intro::before,
+.work-section::before,
+.team-section::before,
+.contact-section::before {
+    left: 3rem; /* content edge 4rem minus 1rem padding */
+}
+
+@media (max-width: 1024px) {
+    .editorial-intro::before,
+    .work-section::before,
+    .team-section::before,
+    .contact-section::before {
+        left: 1rem; /* content edge 2rem minus 1rem padding */
+    }
+}
