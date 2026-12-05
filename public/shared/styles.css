@@ -1171,39 +1171,26 @@ footer {
 }
 
 /* ─── Header logo placement ───
-   Desktop and tablet: the large wordmark is centred over the hero video.
-   Phones (600px and below — every iPhone in portrait): the small logo sits top-left instead. */
+   Every screen size: the wordmark is centred over the hero video.
+   (The small nav logo stays in the markup but is not shown.) */
 
 nav.nav-links-only .site-logo {
     display: none;
 }
 
-@media (max-width: 600px) {
-    nav.nav-links-only {
-        justify-content: space-between;
-    }
-
-    nav.nav-links-only .site-logo {
-        display: inline-flex;
-    }
-
-    /* Keep the hero heading for screen readers and search, but hide it visually. */
-    .hero .hero-logo-heading {
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        margin: -1px;
-        overflow: hidden;
-        clip: rect(0 0 0 0);
-        white-space: nowrap;
-    }
-}
-
-/* Between phone and tablet widths (601–768px) the older small-screen rules
-   anchor the hero to the bottom; keep the wordmark centred there instead. */
-@media (min-width: 601px) and (max-width: 768px) {
+/* The older small-screen rules anchor the hero to the bottom;
+   keep the wordmark in the middle of the video instead. */
+@media (max-width: 768px) {
     .hero {
         justify-content: center;
         padding-bottom: 0;
+    }
+}
+
+/* Phones: a slightly larger wordmark so it holds the centre of the screen. */
+@media (max-width: 600px) {
+    .hero .hero-logo-heading {
+        font-size: 5vw;
+        margin-bottom: 0;
     }
 }
