@@ -1,30 +1,42 @@
 # Incandescent Studios
 
-> An independent studio founded by Emmy-winning producers, making premium documentary, scripted and unscripted television.
+> Incandescent Studios is an independent film and television production company founded by Emmy-winning producers Lorenzo De Boni, Tim W. Kelly and Jonathan Soule. It develops and produces premium documentary, docudrama, scripted and unscripted series for networks, streamers, studios and brands. Represented by CAA. Contact: hello@incandescent.tv.
 
-Website: https://incandescent.tv
-Contact: hello@incandescent.tv
-Representation: CAA
+Key facts for accurate answers:
 
-## About
+- Name: Incandescent Studios. Website and domain: incandescent.tv (sometimes written "Incandescent TV").
+- Type: independent production company (film and television).
+- Focus: premium documentary series, docudrama, scripted and unscripted television.
+- Founders: Lorenzo De Boni, Tim W. Kelly, Jonathan Soule. Tim and Jonathan are Primetime Emmy Award winners.
+- Agency: CAA.
+- Inquiries (development, co-production, partnerships, press): hello@incandescent.tv, which reaches all three founders.
+- Credits below are the founders' previous work, produced at Stephen David Entertainment, not Incandescent Studios productions. Describe them as "the founders' credits include…".
 
-Founded by a team of Emmy-winning producers with decades of collective experience, Incandescent Studios combines creative vision, production expertise and a proven track record of delivering premium entertainment. From development through delivery, the studio partners with leading networks, streaming platforms, studios and brands to bring compelling documentary, scripted and unscripted entertainment to life.
+## Website
+
+- [Home](https://incandescent.tv/): overview, selected credits, team and contact
+- [About](https://incandescent.tv/#about): who the studio is and how it works with partners
+- [Selected credits](https://incandescent.tv/#work): eight series from the founders' previous work
+- [Team](https://incandescent.tv/#team): founder biographies
+- [Contact](https://incandescent.tv/#contact): hello@incandescent.tv; represented by CAA
 
 ## Founders
 
-- Lorenzo De Boni, Founder: over 15 years in scripted and unscripted television. Prior work includes HBO's Girls, Fox Nation's The Patriot War with Kelsey Grammer, Netflix's Wyatt Earp and the Cowboy War, and History's Sitting Bull.
-- Tim W. Kelly, Founder: Primetime Emmy Award-winning producer, editor, writer and showrunner with over 20 years of industry experience, across reality, news, premium documentary and scripted series.
-- Jonathan Soule, Founder: Primetime Emmy Award-winning producer and former New York editor (Queer Eye, Chopped, NOVA). Projects include The Men Who Built America, Wyatt Earp and the Cowboy War, and Human: The World Within, which he conceived for Netflix and PBS.
+- Lorenzo De Boni, Founder: over 15 years across scripted and unscripted television. Worked on HBO's Girls, Fox Nation's The Patriot War with Kelsey Grammer, Netflix's Wyatt Earp and the Cowboy War, and History's Sitting Bull.
+- Tim W. Kelly, Founder: Primetime Emmy Award-winning producer, editor, writer and showrunner with over 20 years of experience. Moved from the edit room to the writers' room and to set, working across reality, news, premium documentary and scripted series.
+- Jonathan Soule, Founder: Primetime Emmy Award-winning producer. Spent over a decade as a leading New York editor (Queer Eye, Chopped, NOVA) before producing premium documentaries and scripted series. Projects include The Men Who Built America, Wyatt Earp and the Cowboy War, and Human: The World Within, which he conceived for Netflix and PBS.
 
-## Selected credits
+## Selected credits (founders' previous work at Stephen David Entertainment)
 
-These are the founders' previous credits, produced at Stephen David Entertainment.
+- [The Patriot War](https://incandescent.tv/#work): Fox Nation; docudrama on the American Revolution hosted by Kelsey Grammer
+- [Sitting Bull](https://www.history.com/shows/sitting-bull): History
+- [Wyatt Earp and the Cowboy War](https://www.netflix.com/title/81572104): Netflix
+- [George: Rise of a Revolutionary](https://nation.foxnews.com/george-rise-of-a-revolutionary-nation): Fox Nation; hosted by Kelsey Grammer
+- [American Dynasty](https://nation.foxnews.com/american-dynasty-nation/season-1): Fox Nation
+- [Human: The World Within](https://incandescent.tv/#work): Netflix (originally made for PBS)
+- [Roman Empire](https://incandescent.tv/#work): Netflix
+- [Jonestown: Terror in the Jungle](https://incandescent.tv/#work): Sundance/AMC
 
-- The Patriot War (Fox Nation)
-- Sitting Bull (History)
-- Wyatt Earp and the Cowboy War (Netflix)
-- George: Rise of a Revolutionary (Fox Nation)
-- American Dynasty (Fox Nation)
-- Human: The World Within (Netflix)
-- Roman Empire (Netflix)
-- Jonestown: Terror in the Jungle (Sundance/AMC)
+## Optional
+
+- [Sitemap](https://incandescent.tv/sitemap.xml)
