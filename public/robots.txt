@@ -1,2 +1,6 @@
+# Search engines and AI agents are welcome to read and index incandescent.tv.
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /brand/
+
+Sitemap: https://incandescent.tv/sitemap.xml
