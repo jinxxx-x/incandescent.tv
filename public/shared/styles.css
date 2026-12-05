@@ -1194,3 +1194,23 @@ nav.nav-links-only .site-logo {
         margin-bottom: 0;
     }
 }
+
+/* ─── Poster loading ───
+   Each card shows its poster's own colour until the image arrives,
+   then the poster fades in, so there's never an empty box or a hard pop. */
+.poster-grid .card-image-wrapper {
+    background: var(--poster-bg, var(--bg-panel));
+}
+
+.poster-grid .card-image-wrapper img {
+    opacity: 0;
+    transition: opacity 0.45s ease, filter 0.8s var(--ease-cinematic);
+}
+
+.poster-grid .card-image-wrapper img.is-loaded {
+    opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .poster-grid .card-image-wrapper img { transition: none; }
+}

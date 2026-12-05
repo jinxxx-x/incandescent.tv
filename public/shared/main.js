@@ -10,6 +10,14 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    // Posters fade in once loaded (each <img> also does this itself via onload;
+    // this catches any that finished before the handler ran).
+    document.querySelectorAll('.poster-grid img').forEach(img => {
+        const show = () => img.classList.add('is-loaded');
+        if (img.complete && img.naturalWidth) show();
+        else img.addEventListener('load', show, { once: true });
+    });
+
     // Scroll-triggered fade-in
     const fadeEls = document.querySelectorAll('.fade-in');
     if (fadeEls.length > 0) {
@@ -20,7 +28,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     observer.unobserve(entry.target);
                 }
             });
-        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+        }, { threshold: 0, rootMargin: '0px 0px -40px 0px' }); // trigger as soon as a section's top edge appears, even for very tall sections
 
         fadeEls.forEach(el => observer.observe(el));
     }
