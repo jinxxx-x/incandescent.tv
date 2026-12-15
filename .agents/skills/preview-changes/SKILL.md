@@ -1,6 +1,6 @@
 ---
 name: preview-changes
-description: Save edits to the incandescent.tv site and push them to a review branch on GitHub without changing the live site. Use after making any change to the site, or when asked to "save", "commit", "push for review" or "show me the changes".
+description: Save edits to the incandescent.tv site and push them to a review branch on GitHub without changing the live site. Use when the person wants to review a change before it goes live, or asks to "save", "preview" or "push for review".
 ---
 
 # Preview changes (not live)
@@ -28,7 +28,8 @@ pushes it to GitHub. **It never changes the live site.**
 5. Tell the person:
    - what changed, in plain words;
    - the compare link the script prints;
-   - that it is **not live yet**, and to say "push live" when ready.
+   - that it is **not live yet**, and that you can publish it when they say so
+     (use the push-live skill).
 
 ## If you can't run shell commands
 
@@ -38,5 +39,5 @@ a pull request into `main`. Do not commit to `main` directly.
 
 ## Don't
 
-- Don't push to `main` from this skill.
+- Don't push to `main` from this skill; publishing is the push-live skill.
 - Don't force-push.

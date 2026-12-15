@@ -1,6 +1,6 @@
 ---
 name: push-live
-description: Publish reviewed changes to the live incandescent.tv site by updating main, then confirm the GitHub Pages deploy succeeded. Use ONLY when the person explicitly says "push live", "publish", "go live" or "ship it".
+description: Publish changes to the live incandescent.tv site by updating main, then confirm the GitHub Pages deploy succeeded. Use when the person asks to push, publish, go live or ship a change, or asks for a change to be made live.
 ---
 
 # Push live
@@ -8,13 +8,17 @@ description: Publish reviewed changes to the live incandescent.tv site by updati
 Publishing means updating `main`. GitHub Actions then deploys `public/` to
 https://jinxxx-x.github.io/incandescent.tv/ in about a minute.
 
-**Only do this when the person has explicitly asked to push live in this
-conversation.** A request to "save" or "commit" is not a request to go live.
+The people working on this site may publish freely: when they ask for a
+change to go live, do it without asking again. If they ask only to save or
+preview, use the preview-changes skill instead.
 
 ## Steps
 
-1. Make sure the changes are committed (use the preview-changes skill first).
-2. From the branch that has the changes:
+1. Start from the latest `main` (`git pull --rebase origin main`), make the
+   edit, check it at desktop and phone width, and commit it with a short
+   plain-English message. Run `scripts/bump-cache.sh` first if you changed
+   anything in `public/shared/`.
+2. From the branch that has the changes (this can be `main` itself):
 
    ```bash
    scripts/push-live.sh
@@ -35,9 +39,9 @@ conversation.** A request to "save" or "commit" is not a request to go live.
 
 ## If you can't run shell commands
 
-Open a pull request from your branch into `main` and merge it (no squash
-needed). Then check the "Deploy to GitHub Pages" run in the Actions tab and
-report whether it passed.
+Commit the changed files straight to `main` with your GitHub tools, or open a
+pull request into `main` and merge it. Then check the "Deploy to GitHub Pages"
+run in the Actions tab and report whether it passed.
 
 ## Undo
 

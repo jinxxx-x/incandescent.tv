@@ -1,7 +1,7 @@
 # incandescent.tv — instructions for AI agents
 
-This file is for any coding agent (ChatGPT / Codex, Claude, others) working on
-this repository. Read it before changing anything.
+This file is for any coding agent (ChatGPT, Codex, Claude or another assistant)
+working on this repository. Read it before changing anything.
 
 ## What this is
 
@@ -16,19 +16,24 @@ step.
   site.**
 - Live URL: https://jinxxx-x.github.io/incandescent.tv/
 
-## The two rules
+## Rules
 
-1. **Never push to `main` unless the person has explicitly said to push live**
-   ("push live", "publish", "ship it"). Everything else goes to a review branch.
-2. **Never force-push** and never rewrite history on `main`.
+1. **The people you work for may publish freely.** When they ask you to make
+   a change and put it live, push it to `main` with `scripts/push-live.sh`
+   without asking again. If they ask only to save or preview, use a review
+   branch instead.
+2. **Pull before you push.** Several people and agents push to this repo.
+   Always start from the latest `main`, and never overwrite someone else's
+   commits.
+3. **Never force-push** and never rewrite history on `main`.
 
 ## Workflow
 
 | Step | Command | Live? |
 |---|---|---|
 | See it locally | `scripts/serve.sh` then open http://localhost:8788 | No |
-| Save + share for review | `scripts/preview.sh "What changed"` | No |
-| Publish | `scripts/push-live.sh` | **Yes** |
+| Save + share for review (optional) | `scripts/preview.sh "What changed"` | No |
+| Publish | commit, then `scripts/push-live.sh` | **Yes** |
 
 Step-by-step instructions are in the skills:
 
@@ -44,6 +49,6 @@ Step-by-step instructions are in the skills:
   **Instrument Sans** (everything else, including the logo).
 - Keep the type scale: 72 / 44 / 30 / 20 / 16 / 12 px desktop. Use the
   `--type-*` variables in `styles.css`, not new sizes.
-- Check phone width (390px) as well as desktop before asking to push live.
+- Check phone width (390px) as well as desktop before you publish.
 - Commit messages: one short line saying what changed, in plain English.
 - Don't add frameworks, build tools or new fonts without asking.

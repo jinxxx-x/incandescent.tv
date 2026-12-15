@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Publish the current branch to the live site by fast-forwarding `main`.
 # GitHub Actions then deploys public/ to GitHub Pages.
-# Only run when a person has explicitly said to push live.
+# Fast-forward only: refuses rather than overwrite someone else's commits.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
